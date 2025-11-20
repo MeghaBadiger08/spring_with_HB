@@ -8,6 +8,8 @@ public class SpringWithHbApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(SpringWithHbApplication.class, args);
+		
+		System.out.println("Hello world..");
 	}
 
 }
